@@ -1,0 +1,15 @@
+[project]
+name = "tiny-llm"
+version = "0.1.0"
+description = "A character-level GPT-style transformer built from scratch in pure PyTorch (~5 min to train on CPU)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.9",
+    "nbclient>=0.10.4",
+    "nbformat>=5.10.4",
+    "numpy>=2.4.4",
+    "torch>=2.11.0",
+]
